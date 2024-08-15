@@ -182,7 +182,7 @@ class LLM:
 
 # 3 课后作业
 
-![[Pasted image 20240815224558.png]]
+![](https://github.com/SunXiaoXiang/RAG/blob/main/Pasted%20image%2020240815224558.png)
 
 ## 3.1 知识库构建
 - 确定想要开发应用所在的领域：大模型在哪些领域还存在问题？能否通过知识库进行解决？
