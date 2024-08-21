@@ -72,5 +72,5 @@ cp AICamp_yuan_baseline/Task\ 4：源大模型微调实战/* .
 streamlit run Task\ 4\ 案例：AI简历助手.py --server.address 127.0.0.1 --server.port 6006
 ```
 
- ![[Pasted image 20240821230242.png]]
+![](https://github.com/SunXiaoXiang/RAG/blob/main/ch401.png)
 
